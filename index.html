@@ -18,21 +18,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 :root{color-scheme:dark;--bg:#090711;--panel:#151020;--purple:#9b5cff;--pink:#e45cff;--muted:#b9aecb}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#28133e 0,transparent 45%),var(--bg);color:#fff;font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
-.wrap{width:min(1080px,92%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-weight:900;letter-spacing:2px;color:#fff;font-size:20px}.brand span{color:var(--purple)}nav a{color:var(--muted);text-decoration:none;margin-right:22px;font-size:14px}nav a:hover{color:white}
+.wrap{width:min(1080px,92%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:22px 0}.brand{font-weight:900;letter-spacing:2px;color:#fff;font-size:20px;white-space:nowrap}.brand span{color:var(--purple)}nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover,nav a.active{color:#fff}
 .hero{text-align:center;padding:95px 0 75px}.tag{display:inline-block;border:1px solid #7444a8;background:#211331;color:#d9b8ff;border-radius:30px;padding:5px 16px;font-size:13px}.hero h1{font-size:clamp(42px,8vw,82px);line-height:1.2;margin:22px 0 12px;font-weight:900;letter-spacing:2px;text-shadow:0 0 35px #a34cff66}.hero h1 span{color:var(--purple)}.hero p{color:var(--muted);max-width:620px;margin:0 auto 28px}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:12px 25px;font:700 15px Vazirmatn;cursor:pointer;text-decoration:none}.primary{background:linear-gradient(120deg,#8b45ef,#d34df0);color:white;box-shadow:0 8px 30px #a044df44}.secondary{background:#211a2d;color:white;border:1px solid #49345f}.btn:hover{transform:translateY(-2px)}
 section{padding:42px 0}.section-title{text-align:center;font-size:27px;margin:0 0 8px}.sub{text-align:center;color:var(--muted);margin:0 0 28px}.status,.card{background:linear-gradient(145deg,#191326,#100d19);border:1px solid #30213f;border-radius:18px;padding:25px}.status{max-width:650px;margin:auto;text-align:center}.status strong{font-size:22px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#888;margin-left:8px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card h3{margin:0 0 8px;color:#d8b8ff}.card p{margin:0;color:var(--muted);font-size:14px}.ip{direction:ltr;display:inline-flex;align-items:center;gap:12px;background:#0c0912;border:1px dashed #8151b4;border-radius:12px;padding:10px 15px;margin:15px 0;font-weight:700;letter-spacing:.5px}.copy{background:#302044;color:#fff;border:0;border-radius:8px;padding:7px 12px;cursor:pointer;font:600 13px Vazirmatn}footer{text-align:center;padding:30px 0;color:#8f839f;border-top:1px solid #241a30;margin-top:35px;font-size:13px}
-@media(max-width:700px){nav{display:none}.hero{padding:65px 0 48px}.cards{grid-template-columns:1fr}.status,.card{padding:20px}}
+@media(max-width:700px){header{align-items:flex-start;flex-direction:column}nav{gap:10px 16px}.hero{padding:65px 0 48px}.cards{grid-template-columns:1fr}.status,.card{padding:20px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header><div class="brand">DARK<span>CRAFT</span></div><nav><a href="#home">خانه</a><a href="#status">وضعیت سرور</a><a href="#features">ویژگی‌ها</a><a href="#join">ورود به سرور</a></nav></header>
+<header><div class="brand">DARK<span>CRAFT</span></div><nav><a href="#home">خانه</a><a href="#status">وضعیت سرور</a><a href="#features">ویژگی‌ها</a><a href="#join">ورود به سرور</a><a class="active" href="ranks.html">خرید رنک</a></nav></header>
 <main>
 <section class="hero" id="home">
 <div class="tag">سرور ماینکرفت جاوا</div>
 <h1>DARK <span>CRAFT</span></h1>
 <p>ماجراجویی خودت رو شروع کن! به دارک کرفت بپیوند و در کنار دوستانت دنیای تازه‌ای بساز.</p>
-<div class="actions"><a class="btn primary" href="#join">ورود به سرور</a><a class="btn secondary" href="#features">بیشتر بدان</a></div>
+<div class="actions"><a class="btn primary" href="#join">ورود به سرور</a><a class="btn secondary" href="ranks.html">مشاهده رنک‌ها</a></div>
 </section>
 <section id="status"><h2 class="section-title">وضعیت سرور</h2><p class="sub">وضعیت آنلاین بودن سرور را بررسی کن.</p><div class="status"><div><span class="dot" id="dot"></span><strong id="state">در حال بررسی...</strong></div><p id="players" style="color:var(--muted);margin:5px 0 0">لطفاً چند لحظه صبر کن</p></div></section>
 <section id="features"><h2 class="section-title">چرا دارک کرفت؟</h2><p class="sub">ماجراجویی، ساخت‌وساز و رقابت در کنار دوستان</p><div class="cards"><article class="card"><h3>⛏️ ماجراجویی</h3><p>دنیای ماینکرفت را کشف کن و تجربه‌های تازه بساز.</p></article><article class="card"><h3>🛡️ جامعه دوستانه</h3><p>با بازیکنان دیگر آشنا شو و ماجراجویی گروهی داشته باش.</p></article><article class="card"><h3>🌌 دنیای دارک</h3><p>به جمع بازیکنان دارک کرفت بپیوند و جای خودت را پیدا کن.</p></article></div></section>
