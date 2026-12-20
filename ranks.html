@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090711">
+<meta name="description" content="فروشگاه رنک‌های سرور DarkCraft؛ رنک‌های STAR و DARK با اعتبار ۳۰ روزه.">
+<title>خرید رنک | DarkCraft</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{color-scheme:dark;--bg:#090711;--purple:#9b5cff;--muted:#b9aecb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#28133e 0,transparent 48%),var(--bg);color:#fff;font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+.wrap{width:min(980px,92%);margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:22px 0}
+.brand{font-weight:900;letter-spacing:2px;font-size:20px}.brand span{color:var(--purple)}
+a{color:#d9b8ff;text-decoration:none}
+.back{border:1px solid #49345f;background:#211a2d;padding:8px 15px;border-radius:10px;font-size:14px}
+main{padding:55px 0 75px}
+.tag{display:table;margin:auto;border:1px solid #7444a8;background:#211331;color:#d9b8ff;border-radius:30px;padding:5px 16px;font-size:13px}
+h1{text-align:center;font-size:clamp(34px,7vw,58px);margin:15px 0 4px;line-height:1.4}
+.intro{text-align:center;color:var(--muted);margin:0 0 38px}
+.ranks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.rank{position:relative;overflow:hidden;text-align:center;padding:30px 24px;border:1px solid #39264e;border-radius:22px;background:linear-gradient(145deg,#1b1429,#100d19);box-shadow:0 15px 50px #0005}
+.rank.star{border-color:#80652d;background:linear-gradient(145deg,#282117,#120f19)}
+.symbol{width:76px;height:76px;margin:0 auto 12px;border-radius:22px;display:grid;place-items:center;font-size:38px;background:#302719;color:#ffd45c}
+.dark .symbol{background:#29213b;color:#c39aff}
+.rank h2{font-size:30px;margin:0;letter-spacing:2px}
+.star h2{color:#ffd45c}.dark h2{color:#c39aff}
+.price{font-size:27px;font-weight:900;margin:12px 0 0}
+.duration{color:var(--muted);font-size:14px;margin:3px 0 20px}
+.buy{display:inline-block;border:0;border-radius:12px;padding:11px 25px;background:linear-gradient(120deg,#8b45ef,#d34df0);color:white;font:700 15px Vazirmatn;cursor:pointer}
+.star .buy{background:linear-gradient(120deg,#9b7028,#d9a83d)}
+.note{margin:26px auto 0;max-width:680px;text-align:center;color:#a99bb9;font-size:13px;background:#151020;border:1px solid #30213f;border-radius:14px;padding:14px 18px}
+footer{text-align:center;padding:25px 0;color:#8f839f;border-top:1px solid #241a30;font-size:13px}
+@media(max-width:650px){header{align-items:flex-start}.ranks{grid-template-columns:1fr}main{padding-top:35px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">DARK<span>CRAFT</span></div><a class="back" href="index.html">← بازگشت به سایت</a></header>
+<main>
+<div class="tag">فروشگاه رسمی سرور</div>
+<h1>خرید رنک</h1>
+<p class="intro">رنک موردنظرت رو انتخاب کن و با امکانات ویژه وارد دنیای دارک کرفت شو.</p>
+<div class="ranks">
+<article class="rank star">
+<div class="symbol" aria-hidden="true">★</div>
+<h2>STAR</h2>
+<div class="price">۲۰۰٬۰۰۰ تومان</div>
+<p class="duration">اعتبار رنک: ۳۰ روز</p>
+<button class="buy" type="button" onclick="paymentNotice()">خرید STAR</button>
+</article>
+<article class="rank dark">
+<div class="symbol" aria-hidden="true">☾</div>
+<h2>DARK</h2>
+<div class="price">۴۰۰٬۰۰۰ تومان</div>
+<p class="duration">اعتبار رنک: ۳۰ روز</p>
+<button class="buy" type="button" onclick="paymentNotice()">خرید DARK</button>
+</article>
+</div>
+<p class="note">بخش انتخاب رنک آماده است؛ پرداخت آنلاین و تحویل خودکار هنوز به درگاه پرداخت و پنل سرور متصل نشده‌اند.</p>
+</main>
+<footer>© DARK CRAFT — فروشگاه رنک</footer>
+</div>
+<script>
+function paymentNotice(){alert('پرداخت آنلاین هنوز فعال نشده است. برای خرید، لطفاً فعلاً با مدیریت سرور هماهنگ کن.')}
+</script>
+</body>
+</html>
